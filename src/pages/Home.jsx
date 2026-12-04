@@ -33,12 +33,7 @@ export default function Home() {
               <p className="intro-paragraph desktop-copy">
                 Dham Rejini Special Hire was conceived to elevate the standards of chartered bus travel in Sri Lanka. As a recognized VVIP Party Bus and Grand Luxury Limousine Edition, we provide high-profile corporate retreats, festive family gatherings, wedding party logistics, and long-distance island tours with unmatched energy and comfort.
               </p>
-              <p className="intro-paragraph mobile-copy">
-                Travel across Sri Lanka in comfort, style, and confidence. Dham Rejini is ideal for tours, weddings, family trips, and corporate journeys.
-              </p>
-              <p className="intro-paragraph desktop-copy">
-                Every booking is personally coordinated with direct accountability, transparent communication, and meticulous attention to cleanliness, sound quality, mechanical safety, and passenger comfort.
-              </p>
+             
               <div className="intro-cta-row">
                 <Link to="/about" className="btn-secondary">
                   <span>THE DHAM REJINI STORY</span>
@@ -58,7 +53,8 @@ export default function Home() {
                 </div>
                 <div className="stat-content">
                   <span className="stat-heading">Island-Wide Range</span>
-                  <p className="stat-desc">Operates across all scenic routes, coastal highways, and mountain provinces.</p>
+                  <p className="stat-desc desktop-copy">Operates across all scenic routes, coastal highways, and mountain provinces.</p>
+                  <p className="stat-desc mobile-copy">Island-wide routes and tours.</p>
                 </div>
               </div>
 
@@ -68,7 +64,8 @@ export default function Home() {
                 </div>
                 <div className="stat-content">
                   <span className="stat-heading">Punctual Schedules</span>
-                  <p className="stat-desc">Dedicated route planning with strict departure and arrival discipline.</p>
+                  <p className="stat-desc desktop-copy">Dedicated route planning with strict departure and arrival discipline.</p>
+                  <p className="stat-desc mobile-copy">Reliable timing and planning.</p>
                 </div>
               </div>
 
@@ -78,7 +75,8 @@ export default function Home() {
                 </div>
                 <div className="stat-content">
                   <span className="stat-heading">Pristine Fleet Care</span>
-                  <p className="stat-desc">Maintained in conjunction with Alankara Automotive engineering standards.</p>
+                  <p className="stat-desc desktop-copy">Maintained in conjunction with Alankara Automotive engineering standards.</p>
+                  <p className="stat-desc mobile-copy">Clean, maintained, and road-ready.</p>
                 </div>
               </div>
             </div>
@@ -97,7 +95,12 @@ export default function Home() {
           <SectionHeading
             badge="BESPOKE CHARTER SOLUTIONS"
             title="SPECIAL HIRE SERVICES"
-            subtitle="Tailored private transport options suited for your group's unique itinerary, safety priorities, and celebration needs."
+            subtitle={
+              <>
+                <span className="desktop-copy">Tailored private transport options suited for your group's unique itinerary, safety priorities, and celebration needs.</span>
+                <span className="mobile-copy">Choose the perfect private travel option.</span>
+              </>
+            }
           />
 
           <div className="services-grid">

@@ -12,7 +12,10 @@ export default function ServiceCard({ service, onBookNow }) {
       <div className="service-card-body">
         <div className="service-category-badge">{service.category}</div>
         <h3 className="service-card-title">{service.title}</h3>
-        <p className="service-card-summary">{service.summary}</p>
+        <p className="service-card-summary desktop-copy">{service.summary}</p>
+        {service.mobileSummary && (
+          <p className="service-card-summary mobile-copy">{service.mobileSummary}</p>
+        )}
 
         <ul className="service-features-list">
           {service.features.map((feature, idx) => (

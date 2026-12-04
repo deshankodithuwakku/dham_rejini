@@ -4,6 +4,7 @@ export const specialHireServices = [
     title: "PRIVATE TOURS",
     category: "Sightseeing & Expeditions",
     summary: "Curated multi-day journeys across Sri Lanka's cultural triangle, central highlands, hill country, and coastal circuits in the luminous Dham Rejini coach.",
+    mobileSummary: "Explore Sri Lanka with a flexible private tour plan.",
     features: [
       "Custom route flexibility",
       "Scenic stops on demand",
@@ -18,6 +19,7 @@ export const specialHireServices = [
     title: "FAMILY TRIPS",
     category: "Family Reunions & Holidays",
     summary: "Safe, peaceful, and relaxed group travel tailored for multi-generational families exploring national parks or beach retreats.",
+    mobileSummary: "Comfortable transport for memorable family trips.",
     features: [
       "Smooth ride quality",
       "Spacious family seating",
@@ -32,6 +34,7 @@ export const specialHireServices = [
     title: "GROUP TRAVEL",
     category: "Pilgrimages & Clubs",
     summary: "Dependable transportation for religious pilgrimages, community sports teams, recreational clubs, and social societies.",
+    mobileSummary: "Reliable transport for all group sizes.",
     features: [
       "Unified group coordination",
       "Island-wide drop & pickup",
@@ -46,6 +49,7 @@ export const specialHireServices = [
     title: "WEDDINGS & EVENTS",
     category: "Celebrations & Banquets",
     summary: "Dignified, pristine coach hire ensuring your cherished guests, wedding party, and relatives arrive together in vibrant style.",
+    mobileSummary: "Stylish and spacious transport for your special day.",
     features: [
       "Spotless presentation",
       "Punctual multi-venue transfers",
@@ -60,6 +64,7 @@ export const specialHireServices = [
     title: "CORPORATE TRIPS",
     category: "Executive & Company Outings",
     summary: "Executive-level transit for corporate annual conventions, employee day-outs, client hospitality, and industry site visits.",
+    mobileSummary: "Discreet and efficient transport for business professionals.",
     features: [
       "Iconic road presence",
       "Productive tranquil cabin",
@@ -74,6 +79,7 @@ export const specialHireServices = [
     title: "SCHOOL / UNIVERSITY TRIPS",
     category: "Academic & Youth Journeys",
     summary: "Vigilant, safety-focused transport for educational excursions, academic campus tours, and university society getaways.",
+    mobileSummary: "Safe and reliable transport for students.",
     features: [
       "Uncompromising safety focus",
       "Experienced vetted driver",
