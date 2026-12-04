@@ -4648,305 +4648,136 @@ body,
   }
 
   .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* 4. Mobile & Small Tablet (< 768px): The Ultimate Clean, Spacious Experience */
-@media (max-width: 768px) {
-  /* Prevent iOS automatic zoom on text input focus */
-  input,
-  select,
-  textarea,
-  .form-input,
-  .day-plan-input {
-    font-size: 16px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
+    margin-bottom: 30px;
   }
 
-  .container {
-    padding-left: 16px;
-    padding-right: 16px;
+  .footer-col.brand-col,
+  .footer-col.contact-col {
+    grid-column: 1 / -1;
   }
 
-  .section-spacing {
-    padding-top: 40px;
-    padding-bottom: 40px;
+  .footer-brand-logo {
+    justify-content: center;
+    margin-bottom: 14px;
   }
 
-  .section-header {
-    margin-bottom: 24px;
+  .footer-brand-text {
+    text-align: left;
   }
 
-  .section-subtitle {
-    font-size: 0.86rem;
+  .footer-logo-img {
+    height: 42px;
+  }
+
+  .footer-statement {
+    max-width: 420px;
+    margin: 0 auto 14px;
+    text-align: center;
+    font-size: 0.84rem;
     line-height: 1.55;
   }
 
-  .hero-section {
-    min-height: 82svh;
-  }
-
-  .hero-content-container {
-    padding-top: 84px;
-    padding-bottom: 24px;
-  }
-
-  .hero-badge {
-    font-size: 0.61rem;
-    letter-spacing: 0.08em;
-  }
-
-  .hero-logo-img {
-    height: 44px;
-  }
-
-  .hero-tagline {
-    margin-bottom: 12px;
-  }
-
-  .hero-cta-group {
-    max-width: 330px;
-    margin-top: 8px;
-    margin-bottom: 18px;
-  }
-
-  .hero-meta-strip {
-    max-width: 330px;
-    padding: 8px 12px;
-  }
-
-  .intro-section {
-    padding-top: 44px;
-    padding-bottom: 44px;
-  }
-
-  .intro-grid {
+  .footer-owner-indicator {
     display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .intro-text-col {
-    text-align: center;
-  }
-
-  .intro-text-col .section-badge {
-    margin-bottom: 10px;
-  }
-
-  .intro-title {
-    max-width: 340px;
-    margin: 0 auto 10px;
-    font-size: clamp(1.55rem, 7vw, 2rem);
-    line-height: 1.24;
-  }
-
-  .intro-paragraph.mobile-copy {
-    max-width: 360px;
-    margin: 0 auto 18px;
-    font-size: 0.9rem;
-    line-height: 1.65;
-  }
-
-  .intro-cta-row {
-    width: 100%;
-    margin-top: 18px;
-    gap: 12px;
-  }
-
-  .intro-cta-row .btn-secondary {
-    min-height: 48px;
-  }
-
-  .intro-owner-stamp {
-    min-height: 38px;
-  }
-
-  .intro-stats-col {
-    display: none;
-  }
-
-  .services-section .section-header {
-    margin-bottom: 22px;
-  }
-
-  .services-section .section-subtitle {
-    max-width: 340px;
+    width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
   }
 
-  .services-grid {
-    display: flex;
-    width: calc(100% + 28px);
-    margin-left: -14px;
-    padding: 4px 14px 18px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-padding-left: 14px;
-    gap: 12px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+  .footer-col-title {
+    margin-bottom: 12px;
+    font-size: 0.76rem;
   }
 
-  .services-grid::-webkit-scrollbar {
-    display: none;
+  .footer-link-list {
+    gap: 9px;
   }
 
-  .services-grid > .service-card {
-    flex: 0 0 86%;
-    max-width: 320px;
-    min-height: 260px;
-    scroll-snap-align: start;
-  }
-
-  .service-card-body {
-    padding: 22px 18px 16px;
-  }
-
-  .service-card-title {
-    font-size: 1.25rem;
-  }
-
-  .service-card-summary {
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
-    font-size: 0.86rem;
-  }
-
-  .service-features-list {
-    gap: 8px;
-  }
-
-  .service-feature-item {
+  .footer-link,
+  .footer-venture-link {
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
     font-size: 0.82rem;
   }
 
-  .service-card-footer {
-    padding: 14px 18px 18px;
+  .footer-coverage-note {
+    margin-top: 14px;
+    align-items: flex-start;
+    line-height: 1.45;
   }
 
-  .services-view-more {
-    margin-top: 8px;
-  }
-
-  .services-view-more .btn-secondary {
-    width: 100%;
-  }
-
-  .desktop-copy {
-    display: none;
-  }
-
-  .mobile-copy {
-    display: block;
-  }
-
-  .about-intro-section {
-    padding-top: 40px;
-    padding-bottom: 40px;
-  }
-
-  .about-two-col {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-  }
-
-  .about-col-media {
-    order: -1;
-    width: 100%;
-  }
-
-  .about-image-card {
-    border-radius: 18px;
-  }
-
-  .about-bus-photo {
-    height: 220px;
-    aspect-ratio: auto;
-    object-position: center 48%;
-  }
-
-  .about-image-caption {
-    padding: 10px 12px;
-  }
-
-  .about-logo-badge-img {
-    height: 24px;
-  }
-
-  .about-image-caption span {
-    font-size: 0.62rem;
-  }
-
-  .about-col-text {
-    width: 100%;
+  .footer-col.contact-col {
     text-align: center;
   }
 
-  .about-col-text .section-badge {
-    margin-bottom: 8px;
-  }
-
-  .about-h2 {
-    max-width: 340px;
-    margin: 0 auto 10px;
-    font-size: clamp(1.55rem, 7vw, 2rem);
-    line-height: 1.24;
-  }
-
-  .about-lead-p.mobile-copy {
+  .footer-contact-desc {
     max-width: 360px;
+    margin: 0 auto 12px;
+  }
+
+  .footer-wa-card {
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
     margin: 0 auto 18px;
-    font-size: 0.9rem;
-    line-height: 1.65;
+    min-height: 68px;
   }
 
-  .about-pillars {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+  .footer-social-strip,
+  .social-links-row {
+    align-items: center;
+    justify-content: center;
   }
 
-  .pillar-item {
-    min-height: 132px;
+  .social-btn {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-bottom-bar {
     flex-direction: column;
     align-items: center;
     text-align: center;
     gap: 8px;
-    padding: 14px 10px;
-    background: var(--tertiary-bg);
-    border: 1px solid var(--border-subtle);
-    border-radius: 14px;
+    padding-top: 20px;
   }
 
-  .pillar-icon {
-    width: 34px;
-    height: 34px;
-    margin: 0;
-  }
-
-  .pillar-item h4 {
-    margin-bottom: 4px;
-    font-size: 0.82rem;
-  }
-
-  .pillar-item p {
-    font-size: 0.72rem;
-    line-height: 1.45;
+  .footer-bottom-meta {
+    line-height: 1.5;
   }
 }
 
-@media (max-width: 360px) {
-  .about-pillars {
+@media (max-width: 480px) {
+  .footer-grid {
     grid-template-columns: 1fr;
   }
 
-  .pillar-item {
-    min-height: auto;
+  .footer-col.brand-col,
+  .footer-col.contact-col,
+  .footer-col.nav-col,
+  .footer-col.ventures-col {
+    grid-column: 1;
+  }
+
+  .footer-col.nav-col,
+  .footer-col.ventures-col {
+    padding: 18px 16px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+
+  .footer-owner-indicator {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-wa-card {
+    border-radius: 14px;
   }
 }
 

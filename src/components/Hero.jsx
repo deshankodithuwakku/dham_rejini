@@ -50,10 +50,7 @@ export default function Hero() {
         <div className="hero-layout-single">
           {/* Main Hero Branding & Actions */}
           <div className="hero-text-content">
-            <div className="hero-badge">
-              <Sparkles size={15} />
-              <span>SRI LANKA'S PREMIER VVIP PARTY BUS</span>
-            </div>
+           
 
             <div className="hero-logo-container">
               <img
@@ -68,7 +65,6 @@ export default function Hero() {
               <span className="hero-subbrand">{businessInfo.businessType}</span>
             </h1>
 
-            <p className="hero-tagline">“{businessInfo.heroTagline}”</p>
             <p className="hero-secondary-text">{businessInfo.heroSecondary}</p>
 
             <div className="hero-cta-group">
@@ -80,10 +76,7 @@ export default function Hero() {
                 <span>BOOK NOW</span>
                 <ArrowUpRight size={18} />
               </Link>
-              <Link to="/gallery" className="btn-secondary hero-btn-sub">
-                <ImageIcon size={18} />
-                <span>VIEW GALLERY</span>
-              </Link>
+            
             </div>
 
             
