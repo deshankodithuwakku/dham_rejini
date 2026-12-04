@@ -58,7 +58,7 @@ export default function GalleryPage() {
                 Book Dham Rejini for your upcoming trip or schedule an in-person vehicle inspection before you make your reservation.
               </p>
               <div className="cta-buttons">
-                <Link to="/#booking" className="btn-primary">
+                <Link to="/booking" className="btn-primary">
                   <span>BOOK YOUR TRIP</span>
                   <ArrowRight size={16} />
                 </Link>

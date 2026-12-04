@@ -37,6 +37,7 @@ export default function Navbar() {
     { name: "RESTAURANT", fullName: "KOCHCHI RESTAURANT", path: "/kochchi-restaurant" },
     { name: "GALLERY", path: "/gallery" },
     { name: "CONTACT", path: "/contact" },
+    { name: "BOOKING", path: "/booking" },
   ];
 
   const isActive = (path) => {
@@ -77,7 +78,7 @@ export default function Navbar() {
         <div className="nav-actions">
           <ThemeToggle />
 
-          <Link to="/#booking" className="btn-primary nav-cta-btn">
+          <Link to="/booking" className="btn-primary nav-cta-btn">
             <span>BOOK NOW</span>
             <ArrowUpRight size={16} />
           </Link>
@@ -118,7 +119,7 @@ export default function Navbar() {
 
           <div className="mobile-drawer-cta">
             <Link
-              to="/#booking"
+              to="/booking"
               className="btn-primary mobile-cta-action"
               onClick={() => setMobileMenuOpen(false)}
             >

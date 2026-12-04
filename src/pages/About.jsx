@@ -53,7 +53,7 @@ const historyMilestones = [
     desc: "Today, Dham Rejini has evolved into Sri Lanka's benchmark VVIP luxury celebration coach (SP NB - 4118). Featuring high-fidelity club sound walls, luminous neon LED contour lighting, executive reclining lounge seats, and an elite private charter travel experience.",
     highlight: "Sri Lanka's pinnacle celebration coach setting the gold standard in luxury group travel.",
     image: assetUrl("assets/images/bus-real.jpg"),
-    alt: "Dham Rejini SP NB-4118 modern VVIP Luxury Party Bus"
+    alt: "Dham Rejini SP NB-4110 modern VVIP Luxury Party Bus"
   }
 ];
 
@@ -82,10 +82,13 @@ export default function About() {
             <div className="about-col-text">
               <span className="section-badge">BRAND PHILOSOPHY</span>
               <h2 className="about-h2">A Distinct Vision for Private Travel</h2>
-              <p className="about-lead-p">
+              <p className="about-lead-p desktop-copy">
                 Dham Rejini Special Hire was created to give Sri Lankan travelers, organizers, and families a dependable, premium transport alternative. While conventional bus travel can often feel impersonal and ordinary, Dham Rejini approaches every private charter as a high-standard celebration and travel experience.
               </p>
-              <p className="about-body-p">
+              <p className="about-lead-p mobile-copy">
+                Premium private travel for families, weddings, tours, and corporate journeys across Sri Lanka.
+              </p>
+              <p className="about-body-p desktop-copy">
                 We believe that when people travel together—whether celebrating a wedding, embarking on an annual office tour, or visiting sacred pilgrimage sites—the bus itself is not simply transit; it is the shared space where memories, music, laughter, and camaraderie begin.
               </p>
               <div className="about-pillars">
@@ -109,7 +112,7 @@ export default function About() {
             <div className="about-col-media">
               <div className="about-image-card">
                 <img
-                  src={assetUrl("assets/images/bus-real.jpg")}
+                  src={assetUrl("assets/images/hero-upload/hero-03.jpeg")}
                   alt="Dham Rejini VVIP Party Bus SP NB - 4118"
                   className="about-bus-photo"
                   loading="lazy"
@@ -267,7 +270,6 @@ export default function About() {
       </section>
 
       {/* Professional Owner Section */}
-      <OwnerSection showEnterpriseLinks={true} />
 
       {/* Bottom CTA */}
       <section className="cta-banner-section section-spacing">
@@ -280,7 +282,7 @@ export default function About() {
                 Connect with founder Supun Wijesinghe today to discuss travel routes, schedule vehicle inspections, or receive an immediate trip quotation.
               </p>
               <div className="cta-buttons">
-                <Link to="/#booking" className="btn-primary">
+                <Link to="/booking" className="btn-primary">
                   <span>BOOK YOUR JOURNEY</span>
                   <ArrowRight size={16} />
                 </Link>

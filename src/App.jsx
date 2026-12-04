@@ -12,6 +12,7 @@ import AlankaraAutomotive from "./pages/AlankaraAutomotive";
 import KochchiRestaurant from "./pages/KochchiRestaurant";
 import GalleryPage from "./pages/GalleryPage";
 import Contact from "./pages/Contact";
+import Booking from "./pages/Booking";
 
 const basename = import.meta.env.BASE_URL.replace(/\/$/, "");
 
@@ -50,6 +51,7 @@ export default function App() {
               <Route path="/kochchi-restaurant" element={<KochchiRestaurant />} />
               <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/booking" element={<Booking />} />
               <Route path="*" element={<Home />} />
             </Routes>
           </main>

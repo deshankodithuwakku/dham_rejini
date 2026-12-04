@@ -1,47 +1,49 @@
 import { assetUrl } from "../lib/assetUrl.js";
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Image as ImageIcon, Sparkles } from "lucide-react";
 import { businessInfo } from "../data/business";
-import heroVideo from "../assets/videos/hero.mp4";
+
+const heroPhotos = [
+  assetUrl("assets/images/hero-upload/hero-01.jpg"),
+  assetUrl("assets/images/hero-upload/hero-02.jpg"),
+  assetUrl("assets/images/hero-upload/hero-03.jpeg"),
+];
 
 export default function Hero() {
-  const videoRef = useRef(null);
+  const [activePhoto, setActivePhoto] = useState(0);
 
   useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.defaultMuted = true;
-      videoRef.current.muted = true;
-      videoRef.current.play().catch((err) => {
-        console.warn("Video autoplay error:", err);
-      });
-    }
-  }, []);
+    const interval = window.setInterval(() => {
+      setActivePhoto((current) => (current + 1) % heroPhotos.length);
+    }, 5500);
 
-  const handleScrollToBooking = (e) => {
-    e.preventDefault();
-    const element = document.getElementById("booking");
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+    return () => window.clearInterval(interval);
+  }, []);
 
   return (
     <section className="hero-section" aria-label="Dham Rejini Hero Showcase">
-      <div className="hero-background-container">
-        <video
-          ref={videoRef}
-          className="hero-video"
-          autoPlay
-          loop
-          muted
-          playsInline
-          poster={assetUrl("assets/videos/hero.mp4")}
-        >
-          <source src={heroVideo} type="video/mp4" />
-          <source src={assetUrl("assets/videos/hero.mp4")} type="video/mp4" />
-        </video>
+      <div className="hero-background-container" aria-hidden="true">
+        {heroPhotos.map((photo, index) => (
+          <img
+            key={photo}
+            src={photo}
+            alt=""
+            className={`hero-image ${index === activePhoto ? "hero-image-active" : ""}`}
+          />
+        ))}
         <div className="hero-overlay" />
+        <div className="hero-photo-indicators">
+          {heroPhotos.map((photo, index) => (
+            <button
+              key={`indicator-${photo}`}
+              type="button"
+              className={index === activePhoto ? "active" : ""}
+              aria-label={`Show hero photo ${index + 1}`}
+              onClick={() => setActivePhoto(index)}
+            />
+          ))}
+        </div>
       </div>
 
       <div className="container hero-content-container">
@@ -70,37 +72,21 @@ export default function Hero() {
             <p className="hero-secondary-text">{businessInfo.heroSecondary}</p>
 
             <div className="hero-cta-group">
-              <a
-                href="#booking"
-                onClick={handleScrollToBooking}
+              <Link
+                to="/booking"
                 className="btn-primary hero-btn-main"
                 id="hero-book-now"
               >
                 <span>BOOK NOW</span>
                 <ArrowUpRight size={18} />
-              </a>
+              </Link>
               <Link to="/gallery" className="btn-secondary hero-btn-sub">
                 <ImageIcon size={18} />
                 <span>VIEW GALLERY</span>
               </Link>
             </div>
 
-            <div className="hero-meta-strip">
-              <div className="meta-item">
-                <span className="meta-label">OWNER</span>
-                <strong className="meta-val">{businessInfo.ownerName}</strong>
-              </div>
-              <div className="meta-divider" />
-              <div className="meta-item">
-                <span className="meta-label">DIRECT WHATSAPP</span>
-                <strong className="meta-val">{businessInfo.primaryPhone}</strong>
-              </div>
-              <div className="meta-divider" />
-              <div className="meta-item">
-                <span className="meta-label">REGISTRATION</span>
-                <strong className="meta-val">SP NB - 4110</strong>
-              </div>
-            </div>
+            
           </div>
         </div>
       </div>

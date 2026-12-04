@@ -1,9 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Calendar, Info, ShieldCheck, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Phone, Info, ShieldCheck, CheckCircle2 } from "lucide-react";
 import SectionHeading from "../components/SectionHeading";
 import ServiceCard from "../components/ServiceCard";
-import BookingForm from "../components/BookingForm";
 import { specialHireServices } from "../data/services";
 import { businessInfo } from "../data/business";
 
@@ -87,9 +86,6 @@ export default function SpecialHire() {
         </div>
       </section>
 
-      {/* Booking Form Component */}
-      <BookingForm id="booking" />
-
       {/* Direct Contact Callout */}
       <section className="cta-banner-section section-spacing">
         <div className="container">
@@ -112,6 +108,10 @@ export default function SpecialHire() {
                 </a>
                 <Link to="/contact" className="btn-secondary">
                   <span>CONTACT PAGE</span>
+                  <ArrowRight size={16} />
+                </Link>
+                <Link to="/booking" className="btn-primary">
+                  <span>BOOK YOUR JOURNEY</span>
                   <ArrowRight size={16} />
                 </Link>
               </div>

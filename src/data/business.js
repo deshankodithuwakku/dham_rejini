@@ -33,7 +33,6 @@ export const marqueeItems = [
   "LIMOUSINE EDITION",
   "WEDDINGS & EVENTS",
   "DHAM REJINI MOTORS",
-  "SUPUN WIJESINGHE",
 ];
 
 export const busFeatures = [
